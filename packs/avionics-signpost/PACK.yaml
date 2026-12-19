@@ -2,7 +2,7 @@ slug: avionics-signpost
 kind: signpost
 title: "Avionics Development Assurance Standards: Signpost (pointers only)"
 publisher: "JG Systems Consulting Ltd."
-license: "MIT"
+license: "MPL-2.0"
 license_tier: 2
 commercial_use: true
 notes: >

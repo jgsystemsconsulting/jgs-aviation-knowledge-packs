@@ -65,6 +65,6 @@ from here.
 | AMC 20-115D and AMC 20-152A | EASA acceptance of DO-178C and DO-254, published inside Easy Access Rules for Acceptable Means of Compliance for Airworthiness of Products, Parts and Appliances (AMC-20). The Amendment 23 volume lists AMC 20-115D, Airborne Software Development Assurance Using EUROCAE ED-12 and RTCA DO-178, and AMC 20-152A. | Amendment 14 origin (ED Decision 2017/020/R) and Amendment 19 origin (ED Decision 2020/010/R), consolidated in EAR Amendment 23 (June 2023) | EASA | Open, pack: easa-rules. The origin decisions: ED Decision 2017/020/R (https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2017020r) and ED Decision 2020/010/R (https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2020010r) | https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-acceptable-means-compliance-airworthiness |
 
 ---
-*Signpost content © JG Systems Consulting Ltd. (MIT). Standard designations and titles
+*Signpost content © JG Systems Consulting Ltd. (MPL-2.0). Standard designations and titles
 are named for reference only; "RTCA", "EUROCAE", "SAE", and document numbers are the
 property of their respective owners. Named for identification, not endorsement.*

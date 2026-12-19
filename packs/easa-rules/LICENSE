@@ -113,7 +113,7 @@ text is reproduced, and none is licensed to this pack:
 
 This licence file governs the content of packs/easa-rules/: SKILL.md,
 chapters/, glossary.md, and cheatsheet.md. The repository tooling, installers,
-and CI are licensed separately under the repository MIT licence and are not
+and CI are licensed separately under the repository MPL-2.0 licence and are not
 covered by this file.
 
 10. PER-SOURCE RECORD
